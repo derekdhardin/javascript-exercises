@@ -13,8 +13,9 @@ const lastName = "Stevenson";
 const thisYear = 1965;
 const birthYear = 1947;
 
-console.log(`Hello! My name is ${firstName} ` + `${lastName} and I am ` + (thisYear-birthYear) + ` years old.` );
+let greeting = `Hello! My name is ${firstName} ` + `${lastName} and I am ` + (thisYear-birthYear) + ` years old.`;
 
+console.log(greeting);
 
 
 
